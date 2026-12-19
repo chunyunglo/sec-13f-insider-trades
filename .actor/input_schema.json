@@ -1,0 +1,58 @@
+{
+  "title": "SEC 13F Holdings & Form 4 Insider Trades",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "mode": {
+      "title": "Data type",
+      "type": "string",
+      "editor": "select",
+      "enum": [
+        "holdings13f",
+        "insiderTrades"
+      ],
+      "default": "holdings13f",
+      "description": "holdings13f returns the positions in the latest 13F-HR filing(s) of an institutional manager. insiderTrades returns the transactions in the latest Form 4 filing(s) for a company or insider."
+    },
+    "cik": {
+      "title": "SEC CIK",
+      "type": "string",
+      "editor": "textfield",
+      "prefill": "1067983",
+      "description": "SEC Central Index Key, 1 to 10 digits, optionally prefixed with CIK, for example 1067983. For holdings13f use the fund manager CIK. For insiderTrades use the company (issuer) CIK. Not needed if you paste XML below."
+    },
+    "xml": {
+      "title": "Filing XML (optional, offline)",
+      "type": "string",
+      "editor": "textarea",
+      "description": "Optional. Raw 13F information table XML or Form 4 XML text, max 20 million characters. If given, nothing is fetched from SEC and the XML is parsed directly."
+    },
+    "maxFilings": {
+      "title": "Max filings",
+      "type": "integer",
+      "editor": "number",
+      "default": 1,
+      "minimum": 1,
+      "maximum": 10,
+      "description": "How many of the most recent matching filings to read when looking up by CIK. Integer 1 to 10, default 1."
+    },
+    "maxRows": {
+      "title": "Max rows",
+      "type": "integer",
+      "editor": "number",
+      "default": 1000,
+      "minimum": 1,
+      "maximum": 5000,
+      "description": "Maximum number of output rows in total. Integer 1 to 5000, default 1000."
+    },
+    "userAgent": {
+      "title": "User-Agent (optional)",
+      "type": "string",
+      "editor": "textfield",
+      "description": "Optional User-Agent sent to SEC EDGAR, 8 to 200 characters. SEC asks automated clients to identify themselves with a contact email, for example MyApp admin@mycompany.com."
+    }
+  },
+  "required": [
+    "mode"
+  ]
+}

@@ -1,0 +1,265 @@
+{
+  "actorSpecification": 1,
+  "fields": {
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "type": "object",
+    "properties": {
+      "status": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "status",
+        "example": "ok"
+      },
+      "message": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "message",
+        "example": null
+      },
+      "cik": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "cik",
+        "example": "12345"
+      },
+      "accessionNumber": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "accessionNumber",
+        "example": null
+      },
+      "form": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "form",
+        "example": null
+      },
+      "filingDate": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "filingDate",
+        "example": null
+      },
+      "reportDate": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "reportDate",
+        "example": null
+      },
+      "filingUrl": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "filingUrl",
+        "example": null
+      },
+      "nameOfIssuer": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "nameOfIssuer",
+        "example": "EXAMPLE CORP"
+      },
+      "titleOfClass": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "titleOfClass",
+        "example": "COM"
+      },
+      "cusip": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "cusip",
+        "example": "123456109"
+      },
+      "figi": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "figi",
+        "example": null
+      },
+      "valueReported": {
+        "type": [
+          "integer",
+          "null"
+        ],
+        "description": "valueReported",
+        "example": 1000000
+      },
+      "shares": {
+        "type": [
+          "integer",
+          "null"
+        ],
+        "description": "shares",
+        "example": 5000
+      },
+      "sharesType": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "sharesType",
+        "example": "SH"
+      },
+      "putCall": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "putCall",
+        "example": null
+      },
+      "investmentDiscretion": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "investmentDiscretion",
+        "example": "SOLE"
+      },
+      "votingSole": {
+        "type": [
+          "integer",
+          "null"
+        ],
+        "description": "votingSole",
+        "example": 5000
+      },
+      "votingShared": {
+        "type": [
+          "integer",
+          "null"
+        ],
+        "description": "votingShared",
+        "example": 0
+      },
+      "votingNone": {
+        "type": [
+          "integer",
+          "null"
+        ],
+        "description": "votingNone",
+        "example": 0
+      }
+    },
+    "required": [],
+    "additionalProperties": true
+  },
+  "views": {
+    "overview": {
+      "title": "Results",
+      "transformation": {
+        "fields": [
+          "status",
+          "message",
+          "cik",
+          "accessionNumber",
+          "form",
+          "filingDate",
+          "reportDate",
+          "filingUrl",
+          "nameOfIssuer",
+          "titleOfClass",
+          "cusip",
+          "figi",
+          "valueReported",
+          "shares",
+          "sharesType",
+          "putCall",
+          "investmentDiscretion",
+          "votingSole",
+          "votingShared",
+          "votingNone"
+        ]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "status": {
+            "label": "status"
+          },
+          "message": {
+            "label": "message"
+          },
+          "cik": {
+            "label": "cik"
+          },
+          "accessionNumber": {
+            "label": "accessionNumber"
+          },
+          "form": {
+            "label": "form"
+          },
+          "filingDate": {
+            "label": "filingDate"
+          },
+          "reportDate": {
+            "label": "reportDate"
+          },
+          "filingUrl": {
+            "label": "filingUrl"
+          },
+          "nameOfIssuer": {
+            "label": "nameOfIssuer"
+          },
+          "titleOfClass": {
+            "label": "titleOfClass"
+          },
+          "cusip": {
+            "label": "cusip"
+          },
+          "figi": {
+            "label": "figi"
+          },
+          "valueReported": {
+            "label": "valueReported"
+          },
+          "shares": {
+            "label": "shares"
+          },
+          "sharesType": {
+            "label": "sharesType"
+          },
+          "putCall": {
+            "label": "putCall"
+          },
+          "investmentDiscretion": {
+            "label": "investmentDiscretion"
+          },
+          "votingSole": {
+            "label": "votingSole"
+          },
+          "votingShared": {
+            "label": "votingShared"
+          },
+          "votingNone": {
+            "label": "votingNone"
+          }
+        }
+      }
+    }
+  }
+}
