@@ -1,0 +1,13 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "Output of SEC 13F Holdings & Form 4 Insider Trades",
+  "description": "Get SEC EDGAR 13F institutional holdings or Form 4 insider trades as clean JSON rows with links to the original filing. Look up by CIK or paste filing XML.",
+  "properties": {
+    "results": {
+      "type": "string",
+      "title": "Results",
+      "description": "One row per processed input",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    }
+  }
+}
