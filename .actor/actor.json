@@ -1,0 +1,19 @@
+{
+  "actorSpecification": 1,
+  "name": "sec-13f-insider-trades",
+  "title": "SEC 13F Holdings & Insider Trades Scraper (Form 4)",
+  "description": "Get SEC EDGAR 13F institutional holdings or Form 4 insider trades as clean JSON rows with links to the original filing. Look up by CIK or paste filing XML.",
+  "version": "0.1",
+  "buildTag": "latest",
+  "dockerfile": "../Dockerfile",
+  "input": "./input_schema.json",
+  "usesStandbyMode": true,
+  "webServerMcpPath": "/mcp",
+  "defaultMemoryMbytes": 512,
+  "minMemoryMbytes": 256,
+  "outputSchema": "./output_schema.json",
+  "storages": {
+    "dataset": "./dataset_schema.json"
+  },
+  "readme": "../README.md"
+}

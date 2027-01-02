@@ -1,0 +1,7 @@
+{
+  "sec-lookup": {
+    "eventTitle": "SEC lookup completed",
+    "eventDescription": "SEC lookup completed",
+    "eventPriceUsd": 0.03
+  }
+}

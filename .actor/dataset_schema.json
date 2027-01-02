@@ -1,0 +1,185 @@
+{
+  "actorSpecification": 1,
+  "fields": {
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "type": "object",
+    "properties": {
+      "status": {
+        "description": "status",
+        "example": "ok"
+      },
+      "message": {
+        "description": "message",
+        "example": null
+      },
+      "cik": {
+        "description": "cik",
+        "example": "12345"
+      },
+      "accessionNumber": {
+        "description": "accessionNumber",
+        "example": null
+      },
+      "form": {
+        "description": "form",
+        "example": null
+      },
+      "filingDate": {
+        "description": "filingDate",
+        "example": null
+      },
+      "reportDate": {
+        "description": "reportDate",
+        "example": null
+      },
+      "filingUrl": {
+        "description": "filingUrl",
+        "example": null
+      },
+      "nameOfIssuer": {
+        "description": "nameOfIssuer",
+        "example": "EXAMPLE CORP"
+      },
+      "titleOfClass": {
+        "description": "titleOfClass",
+        "example": "COM"
+      },
+      "cusip": {
+        "description": "cusip",
+        "example": "123456109"
+      },
+      "figi": {
+        "description": "figi",
+        "example": null
+      },
+      "valueReported": {
+        "description": "valueReported",
+        "example": 1000000
+      },
+      "shares": {
+        "description": "shares",
+        "example": 5000
+      },
+      "sharesType": {
+        "description": "sharesType",
+        "example": "SH"
+      },
+      "putCall": {
+        "description": "putCall",
+        "example": null
+      },
+      "investmentDiscretion": {
+        "description": "investmentDiscretion",
+        "example": "SOLE"
+      },
+      "votingSole": {
+        "description": "votingSole",
+        "example": 5000
+      },
+      "votingShared": {
+        "description": "votingShared",
+        "example": 0
+      },
+      "votingNone": {
+        "description": "votingNone",
+        "example": 0
+      }
+    },
+    "required": [],
+    "additionalProperties": true
+  },
+  "views": {
+    "overview": {
+      "title": "Results",
+      "transformation": {
+        "fields": [
+          "status",
+          "message",
+          "cik",
+          "accessionNumber",
+          "form",
+          "filingDate",
+          "reportDate",
+          "filingUrl",
+          "nameOfIssuer",
+          "titleOfClass",
+          "cusip",
+          "figi",
+          "valueReported",
+          "shares",
+          "sharesType",
+          "putCall",
+          "investmentDiscretion",
+          "votingSole",
+          "votingShared",
+          "votingNone"
+        ]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "status": {
+            "label": "status"
+          },
+          "message": {
+            "label": "message"
+          },
+          "cik": {
+            "label": "cik"
+          },
+          "accessionNumber": {
+            "label": "accessionNumber"
+          },
+          "form": {
+            "label": "form"
+          },
+          "filingDate": {
+            "label": "filingDate"
+          },
+          "reportDate": {
+            "label": "reportDate"
+          },
+          "filingUrl": {
+            "label": "filingUrl"
+          },
+          "nameOfIssuer": {
+            "label": "nameOfIssuer"
+          },
+          "titleOfClass": {
+            "label": "titleOfClass"
+          },
+          "cusip": {
+            "label": "cusip"
+          },
+          "figi": {
+            "label": "figi"
+          },
+          "valueReported": {
+            "label": "valueReported"
+          },
+          "shares": {
+            "label": "shares"
+          },
+          "sharesType": {
+            "label": "sharesType"
+          },
+          "putCall": {
+            "label": "putCall"
+          },
+          "investmentDiscretion": {
+            "label": "investmentDiscretion"
+          },
+          "votingSole": {
+            "label": "votingSole"
+          },
+          "votingShared": {
+            "label": "votingShared"
+          },
+          "votingNone": {
+            "label": "votingNone"
+          }
+        }
+      }
+    }
+  }
+}
